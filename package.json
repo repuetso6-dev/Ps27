@@ -1,0 +1,9 @@
+{
+  "name": "ps27-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PRO SOCCER 27 - servidor online (Temporadas)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

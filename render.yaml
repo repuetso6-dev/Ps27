@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ps27-online
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: GAME_URL
+        value: https://github.com/repuetso6-dev/Ps27/releases/download/v1/juego.bin
